@@ -2,7 +2,7 @@
 title: Animated models
 description: ''
 published: true
-date: '2026-12-13T09:15:04.606Z'
+date: '2026-12-13T09:18:54.915Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-13T09:15:04.606Z'
@@ -21,17 +21,17 @@ These animations have no 3D information. They are flat 2D images, made of a seri
 - The frames are packed densely into one 256x256 [FSH](/fsh) file.
 - If one 256x256 image is not sufficient, a multi-image FSH is possible.
 - Each frame can be at most 256x256 pixels. Keep frames much smaller to keep the FSH file small.
-- The frames do not always align with the 4x4 blocks of DXT compression. This can cause artifacts.
+- The frames do not always align with the 4x4 blocks of [DXT](/dxt) compression. This can cause artifacts.
 
 ### Effect Directory
 
 [Effect Directory](/effdir) animations are used in many contexts. Examples are smoke, steam, sparkle effects, disasters, fauna, the Maxis windmill blades, and any 3D model (other than automata) that moves freely across the map.
 
-An effect is attached to an [S3D](/s3d) model through the REGP section of the S3D. [Xannepan](/people/xannepan) used this method for many of his mods.
+An effect is attached to an [S3D](/s3d) model through the `REGP` section of the S3D. [Xannepan](/people/xannepan) used this method for many of his mods.
 
 ### Animated S3D files
 
-Most [S3D](/s3d) models are static, but the format also supports animation. The Reader shows this with the "frame count" and "frame rate" settings.
+Most [S3D](/s3d) models are static, but the format also supports animation. [Reader](/reader) shows this with the "frame count" and "frame rate" settings.
 
 Maxis used animated S3Ds for these, among others:
 
