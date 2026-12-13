@@ -1,11 +1,13 @@
 ---
-title: "Bitmap Animation Builder"
-description: ""
+title: Bitmap Animation Builder
+description: ''
 published: true
-date: '2019-08-09T02:36:43Z'
-tags: ["Tool", "Custom Tools"]
+date: '2026-12-13T08:47:11.895Z'
+tags:
+  - Tool
+  - Custom Tools
 editor: markdown
-dateCreated: '2009-07-01T13:38:31Z'
+dateCreated: '2009-07-01T13:38:31.000Z'
 ---
 
 <div class="infobox">
@@ -18,9 +20,4 @@ dateCreated: '2009-07-01T13:38:31Z'
 </table>
 </div>
 
-The **Bitmap Animation Builder**, most known as **SC4 BAB**, is a [gmax](/gmax)-addon, that allows the [BATter](/bat) to create animated props with ease. It was created by [OverPoP](/people/overpop) and had undergone rigorous testing, for example by [SimGoober](/people/simgoober), before it's actual release.
-
-<http://img183.imageshack.us/img183/7797/animation05ur01du8.gif>  
-*A development picture, courtesy to [MAS71](/people/mas71)*
-
-> **Note:** This article needs expanding.
+The **Bitmap Animation Builder**, most known as **SC4 BAB**, is a [gmax](/gmax)-addon, that allows the [BATter](/building-architect-tool) to create [animated props](/animation) with ease. It was created by [OverPoP](/people/overpop) and had undergone rigorous testing, for example by [SimGoober](/people/simgoober), before it's actual release.
