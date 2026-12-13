@@ -2,7 +2,7 @@
 title: Animated models
 description: ''
 published: true
-date: '2026-12-13T09:21:12.095Z'
+date: '2026-12-13T10:51:31.526Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-13T09:15:04.606Z'
@@ -91,12 +91,6 @@ Possible workaround: put a second, static flat prop under the animated prop.
 If the prop is raised a little, the model shows on top of the shadow. This is the same as for all other BATs.
 
 An animated S3D also does not cast a shadow itself. Possible workaround: add a second, invisible static prop that casts the shadow.
-
-### Blurry textures
-
-Models with much detail can look blurry, mostly in the far zoom levels. Other modders saw the same problem. The fountain test used the Blackman-Harris pixel filter. Other render settings and pixel filters were not tested yet.
-
-The aim is that zoom 5 SD looks at least as good as zoom 5 HD in the game. In the test, this was not the case. DXT compression can be part of the cause.
 
 ## Source
 
