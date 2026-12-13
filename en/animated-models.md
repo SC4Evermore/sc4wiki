@@ -2,7 +2,7 @@
 title: Animated models
 description: ''
 published: true
-date: '2026-12-13T09:18:54.915Z'
+date: '2026-12-13T09:21:12.095Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-13T09:15:04.606Z'
@@ -22,6 +22,8 @@ These animations have no 3D information. They are flat 2D images, made of a seri
 - If one 256x256 image is not sufficient, a multi-image FSH is possible.
 - Each frame can be at most 256x256 pixels. Keep frames much smaller to keep the FSH file small.
 - The frames do not always align with the 4x4 blocks of [DXT](/dxt) compression. This can cause artifacts.
+
+To make this type of animation in [gmax](/gmax), use the SC4 [Bitmap Animation Builder (BAB)](/bitmap-animation-builder).
 
 ### Effect Directory
 
